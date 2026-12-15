@@ -1,0 +1,2 @@
+description: Use this package when you judge a sign-in against NIST SP 800-63B, revision 4 (August 2025): the authenticator types, which combinations meet each authentication assurance level, the reauthentication limits, and the document's numeric limits on passwords, codes, attempts and session secrets.
+class: standard
