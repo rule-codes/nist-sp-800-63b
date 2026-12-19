@@ -6,11 +6,7 @@ extension NIST.SP.`800`.`63B` {
 }
 
 extension NIST.SP.`800`.`63B`.Limit {
-    public static var password: Cardinal { 15 }
-
-    public static var passwordWithAnotherFactor: Cardinal { 8 }
-
-    public static var passwordPermitted: Cardinal { 64 }
+    public static var password: Password { Password() }
 
     public static var digits: Cardinal { 6 }
 
@@ -18,9 +14,7 @@ extension NIST.SP.`800`.`63B`.Limit {
 
     public static var outOfBand: Duration { .seconds(10 * 60) }
 
-    public static var sessionSecretBits: Cardinal { 64 }
-
-    public static var recoveryCodeBits: Cardinal { 64 }
+    public static var bits: Bits { Bits() }
 
     public static var syncable: NIST.SP.`800`.`63B`.AAL { .two }
 }

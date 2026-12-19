@@ -64,14 +64,14 @@ extension NIST.SP.`800`.`63B` {
     struct `Limit Tests` {
         @Test
         func `the numeric limits are those of revision 4`() {
-            #expect(Limit.password == 15)
-            #expect(Limit.passwordWithAnotherFactor == 8)
-            #expect(Limit.passwordPermitted == 64)
+            #expect(Limit.password.alone == 15)
+            #expect(Limit.password.paired == 8)
+            #expect(Limit.password.permitted == 64)
             #expect(Limit.digits == 6)
             #expect(Limit.failures == 100)
             #expect(Limit.outOfBand == .seconds(600))
-            #expect(Limit.sessionSecretBits == 64)
-            #expect(Limit.recoveryCodeBits == 64)
+            #expect(Limit.bits.session == 64)
+            #expect(Limit.bits.recovery == 64)
             #expect(Limit.syncable == .two)
         }
     }
