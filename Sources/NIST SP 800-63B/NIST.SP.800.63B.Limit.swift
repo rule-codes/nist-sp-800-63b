@@ -2,7 +2,7 @@ public import Cardinal
 public import NIST_SP_800
 
 extension NIST.SP.`800`.`63B` {
-    @frozen public enum Limit {}
+    public enum Limit {}
 }
 
 extension NIST.SP.`800`.`63B`.Limit {
