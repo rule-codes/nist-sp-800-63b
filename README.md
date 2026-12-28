@@ -1,5 +1,7 @@
 # nist-sp-800-63b
 
+An independent implementation of NIST SP 800-63B. Not affiliated with, endorsed by or certified by NIST.
+
 NIST SP 800-63B, Digital Identity Guidelines: Authentication and Authenticator Management.
 
 Class: standard.
