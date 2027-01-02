@@ -2,7 +2,7 @@
 
 An independent implementation of NIST SP 800-63B. Not affiliated with, endorsed by or certified by NIST.
 
-NIST SP 800-63B, Digital Identity Guidelines: Authentication and Authenticator Management.
+Use this package when you judge a sign-in against NIST SP 800-63B, revision 4 (August 2025): the authenticator types, which combinations meet each authentication assurance level, the reauthentication limits, and the document's numeric limits on passwords, codes, attempts and session secrets.
 
 Class: standard.
 
@@ -43,3 +43,7 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 - `NIST.SP.800.63B.Limit` (enum)
 - `NIST.SP.800.63B.Limit.Bits` (struct)
 - `NIST.SP.800.63B.Limit.Password` (struct)
+
+## Notice
+
+The notices of third-party material are in [NOTICE.md](NOTICE.md).
